@@ -1,8 +1,8 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: conic-gradient(from 45deg, #052411 0.000deg, #04220f 60.000deg, #03220f 120.000deg, #021a0b 180.000deg, #011107 240.000deg, #000e05 300.000deg, #000000 360.000deg);
+  --foreground: #cacaca;
 }
 
 @theme inline {
